@@ -1,0 +1,10 @@
+This is a bindle: a program, with everything that it needs.
+This PC doesn't need internet for it.
+
+1. Double-click "OPEN ME".
+2. Wait until it says that it is done.
+3. Double-click the "Start" file that it shows you.
+
+You can take the drive out after step 2.
+
+If something goes wrong, the window says what, why, and what to do next.

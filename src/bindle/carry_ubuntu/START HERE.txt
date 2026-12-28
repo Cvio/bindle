@@ -1,0 +1,24 @@
+This is a bindle for UBUNTU: a program, with everything that it needs.
+This PC doesn't need internet for it, and no password.
+
+On a Windows PC, this folder doesn't work.
+
+1. In the app "Files", click with the RIGHT mouse button on an empty place
+   in this folder. Choose "Open in Terminal". A window for commands opens.
+
+2. Type this line into that window, and press Enter:
+
+   sh open-me.sh
+
+3. It says where the program goes. Press Enter again, and wait until it says
+   "Done!".
+
+4. It then shows a line that starts the program. Keep that line.
+
+You can take the drive out after step 4. The window says how.
+
+Is there no "Open in Terminal"? Then press the keys Ctrl, Alt, and T together.
+A window opens. Type  sh  and a space. Then drag the file "open-me.sh" from the
+app "Files" into the window, let go, and press Enter.
+
+If something goes wrong, the window says what, why, and what to do next.
